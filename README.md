@@ -50,3 +50,7 @@ Power BI dashboard and visualizations are planned as the next stage.
 
 ## Note
 This project uses a small sample dataset created for learning and portfolio demonstration. The findings do not represent actual business sales.
+
+## Power BI Dashboard
+
+![E-Commerce Sales Dashboard](E-Commerce%20Dashboard.png)
